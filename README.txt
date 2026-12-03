@@ -1,10 +1,9 @@
 ================================================================
  PENTESTING A KIOPTRIX: LEVEL 1 (VulnHub)
  Parcial Practico - Curso Hacking Etico
-================================================================
 
-Autor:        Oscar Julian Mojica Calderon
-Institucion:  Universidad de Tecnologia de Santander (UTS)
+Autores:        Oscar Julian Mojica Calderon - Edgar daniel villamizar estupiñan
+Institucion:  Universitaria de Tecnologia de Santander (UTS)
 Programa:     Ingenieria de Sistemas / Ingenieria de Software
 Fecha:        Noviembre de 2026
 
